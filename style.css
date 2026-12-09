@@ -1,0 +1,42 @@
+body{
+    background-color: white;
+    width: 100%;
+}
+
+h1{
+    color: pink;
+    font-weight: bold;
+}
+
+h3{
+    color: pink;
+    font-weight: bold;
+}
+
+li{
+    color: palevioletred;
+    font-size: large;
+}
+
+table, 
+th,
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.author{
+    width: 120px;
+}
+
+.title{
+    width: 200px;
+}
+
+.genre{
+    width: 100px;
+}
+
+.reason{
+    width: 120px;
+}
